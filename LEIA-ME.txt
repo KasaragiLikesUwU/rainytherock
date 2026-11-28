@@ -1,0 +1,13 @@
+RAINYTHEROCK — seu site pessoal
+
+Seus botões de Roblox, Discord, Steam e Spotify já estão configurados com os links enviados.
+Os ícones são em tons de rosa e a imagem enviada continua como plano de fundo.
+
+COMO PUBLICAR GRATUITAMENTE
+1. Acesse https://app.netlify.com/drop
+2. Arraste a pasta rainytherock_site (extraída do ZIP) para a página.
+3. O Netlify gera um link público para compartilhar.
+
+PRIVACIDADE
+O site fica acessível a qualquer pessoa que tenha o link, mas não exige login.
+Quem receber o link poderá repassá-lo. Não coloque informações pessoais sensíveis nele.
